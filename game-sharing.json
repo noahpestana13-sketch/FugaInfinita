@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "title": "Fuga Infinita",
+  "description": "Arcade di guida 3D: sfuggi alla polizia in una città neon, scala le stelle di ricercato, salta sulle rampe, guadagna denaro e costruisci la tua collezione nel garage.",
+  "defaultCaptions": {
+    "x": "Accendi il motore e sfida la polizia in Fuga Infinita: un arcade 3D di inseguimenti, salti, auto e personalizzazioni. Quanto durerà la tua fuga?",
+    "facebook": "Fuga Infinita: guida libera in una città neon, fughe dalla polizia, acrobazie e un garage tutto da personalizzare. Prova a battere il tuo record!",
+    "reddit": "Ho creato Fuga Infinita, un arcade di guida 3D: sopravvivi agli inseguimenti, perdi la polizia, fai acrobazie e usa i guadagni per sbloccare auto e tuning.",
+    "discord": "Fuga Infinita è pronta: città 3D, inseguimenti a 5 stelle, salti, garage e salvataggi persistenti. Chi riesce a restare in fuga più a lungo?"
+  },
+  "assets": {
+    "og": "assets/share/og.png",
+    "favicon": "assets/share/favicon.png"
+  }
+}

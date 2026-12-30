@@ -1,0 +1,31 @@
+node_modules/
+dist/
+shots/
+/.manus-webdev/preview-identity.json
+# Assets restored from assets.lock.json
+/assets/audio/bgm_chase.mp3
+/assets/audio/busted.mp3
+/assets/audio/countdown.mp3
+/assets/audio/crash.mp3
+/assets/audio/engine_loop.mp3
+/assets/audio/evade.mp3
+/assets/audio/jump_whoosh.mp3
+/assets/audio/land_thud.mp3
+/assets/audio/near_miss.mp3
+/assets/audio/nitro.mp3
+/assets/audio/siren_loop.mp3
+/assets/audio/stunt_chime.mp3
+/assets/audio/tire_screech_loop.mp3
+/assets/audio/ui_buy.mp3
+/assets/audio/ui_click.mp3
+/assets/audio/wanted_up.mp3
+/assets/models/car_fulmine.glb
+/assets/models/car_pulce.glb
+/assets/models/car_stallion.glb
+/assets/models/car_viper.glb
+
+.asset-src/
+# Assets restored from assets.lock.json
+/assets/share/favicon.png
+/assets/share/og-raw.png
+/assets/share/og.png
